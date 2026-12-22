@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "tiled",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "tiled-v160.9.jar",
+          "url": "tiled-v160.9.jar",
+          "size": 42985,
+          "sha512": "46fd9164833a567ff23de6aed4bef999974cff0709335df1c2ba48513a6ae3c7b02e6ea835f40fe86be30647423694436170535c98ca3ece9cc14817658ed5d2",
+          "sha256": "97f4fb213215ee65063c3a212429630938d1580821c76cda2e4f0cbd2eb063a9",
+          "sha1": "fcd2a929e7955841cfc5b7e86fd20fed55abe66b",
+          "md5": "98346c7aa733e70105230d3874425074"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiled-v160.9.jar",
+          "url": "tiled-v160.9.jar",
+          "size": 42985,
+          "sha512": "46fd9164833a567ff23de6aed4bef999974cff0709335df1c2ba48513a6ae3c7b02e6ea835f40fe86be30647423694436170535c98ca3ece9cc14817658ed5d2",
+          "sha256": "97f4fb213215ee65063c3a212429630938d1580821c76cda2e4f0cbd2eb063a9",
+          "sha1": "fcd2a929e7955841cfc5b7e86fd20fed55abe66b",
+          "md5": "98346c7aa733e70105230d3874425074"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tiled-v160.9-sources.jar",
+          "url": "tiled-v160.9-sources.jar",
+          "size": 23367,
+          "sha512": "ca7a286e0d64d8406668c03c885d416de7e5a355361a1f97cd391c7cafe35e128064a896fa0e47c38ddba62aae15d80333a5669f9e8a58964dff476e9b6a523f",
+          "sha256": "868d233bfd5e0c676cd09c1730e82a914dbcb5ab18b2f33d3d871f6d0b20ef19",
+          "sha1": "f8fe1e8eb9c764266007e78b02fe8c1bb73d8983",
+          "md5": "57261dc957f6baae83398f2d28b7baa8"
+        }
+      ]
+    }
+  ]
+}

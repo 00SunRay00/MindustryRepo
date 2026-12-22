@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "discord",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "discord-v160.9.jar",
+          "url": "discord-v160.9.jar",
+          "size": 15252,
+          "sha512": "544111327e099ee206ecce6e9083e76fc528380b3a89673395a22e3c0bce076a3072e117dc57398be9d1a974c68b336e22b715a5eb1868c26b54bd52e518108d",
+          "sha256": "88bafcf1b769e9b9ca20b5861b3ee84b0b5aa63e557cb6c7419b7a5470326460",
+          "sha1": "c72c7655e67f39b0a4e86844ffa5e2c5f8a1d8f6",
+          "md5": "c9891bbb76b5b619cea141bb8cfb1e54"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "discord-v160.9.jar",
+          "url": "discord-v160.9.jar",
+          "size": 15252,
+          "sha512": "544111327e099ee206ecce6e9083e76fc528380b3a89673395a22e3c0bce076a3072e117dc57398be9d1a974c68b336e22b715a5eb1868c26b54bd52e518108d",
+          "sha256": "88bafcf1b769e9b9ca20b5861b3ee84b0b5aa63e557cb6c7419b7a5470326460",
+          "sha1": "c72c7655e67f39b0a4e86844ffa5e2c5f8a1d8f6",
+          "md5": "c9891bbb76b5b619cea141bb8cfb1e54"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "discord-v160.9-sources.jar",
+          "url": "discord-v160.9-sources.jar",
+          "size": 4415,
+          "sha512": "bfa88d430db7baf0a806c29506b4b30a1076532830073ee18f743ec87219e31bffecef32925cd2ae4ffb0242bcc88572c2496f343d3763d52a134cf63c1349ac",
+          "sha256": "b7a8115e7e9a46fb34b949ae2d54b54076a7ba5b4726e17cb79ce9f55a7a1d12",
+          "sha1": "d011518ecbeb54b6af5d24507efc0d31b4af3725",
+          "md5": "64139b57ad1a83a1cf2e343bf4165eda"
+        }
+      ]
+    }
+  ]
+}

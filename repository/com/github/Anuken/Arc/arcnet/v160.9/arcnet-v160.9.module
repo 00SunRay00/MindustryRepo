@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "arcnet",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "arcnet-v160.9.jar",
+          "url": "arcnet-v160.9.jar",
+          "size": 52962,
+          "sha512": "263adae0f284f840abcafb17ffdc7560459d7d9c662327886eade9e871aa6baa774293f4f183714217ddc2a45c934e375622f5ef0578d38058de1f28180340fd",
+          "sha256": "1676e8f887a9561baf1e988dd8491a6561e612ad5bb666ae359ce4a9d26ff2d2",
+          "sha1": "3ff046fe38484b0fe1fb3cc45195f28886a42401",
+          "md5": "76575d482c1446c842d8c93eaa7a6b3c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "arcnet-v160.9.jar",
+          "url": "arcnet-v160.9.jar",
+          "size": 52962,
+          "sha512": "263adae0f284f840abcafb17ffdc7560459d7d9c662327886eade9e871aa6baa774293f4f183714217ddc2a45c934e375622f5ef0578d38058de1f28180340fd",
+          "sha256": "1676e8f887a9561baf1e988dd8491a6561e612ad5bb666ae359ce4a9d26ff2d2",
+          "sha1": "3ff046fe38484b0fe1fb3cc45195f28886a42401",
+          "md5": "76575d482c1446c842d8c93eaa7a6b3c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "arcnet-v160.9-sources.jar",
+          "url": "arcnet-v160.9-sources.jar",
+          "size": 28697,
+          "sha512": "2bc9db02ecd91e2975b2b10a44a93eeafdbccfc7d48430bd9b1d9e5d4688b8b9b33c923d504976cd2219b91be6fe14f092674ad832f4f4ccd68e0d38799a80c0",
+          "sha256": "2dfcec863ca476e0296ebccc6cf959aa7e7f6752a6a827541b3f8cfc68ba8433",
+          "sha1": "e50d3e331eda267398c5c77801308f0f49a1d107",
+          "md5": "366c9b63dd98e9defbfae63fcf4e8f5f"
+        }
+      ]
+    }
+  ]
+}

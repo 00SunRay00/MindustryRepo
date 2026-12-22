@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "profiling",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "profiling-v160.9.jar",
+          "url": "profiling-v160.9.jar",
+          "size": 24019,
+          "sha512": "3c07ac9aef77635fcc9abab7b4230f4354670e3a955b1a9b3e9c65408f475ddf9e353583fdfc6e5752241fb33e28012bf6c10077e37adb1487f84287683165cb",
+          "sha256": "7ea2d93daf644e90dc15b7b3e35131516f55f855e72dabe28c1c82ca61c21c7d",
+          "sha1": "d70522dac2956106f45672bcf93c624e653ee4bb",
+          "md5": "ca569e952992d40c298e109742a108fe"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "profiling-v160.9.jar",
+          "url": "profiling-v160.9.jar",
+          "size": 24019,
+          "sha512": "3c07ac9aef77635fcc9abab7b4230f4354670e3a955b1a9b3e9c65408f475ddf9e353583fdfc6e5752241fb33e28012bf6c10077e37adb1487f84287683165cb",
+          "sha256": "7ea2d93daf644e90dc15b7b3e35131516f55f855e72dabe28c1c82ca61c21c7d",
+          "sha1": "d70522dac2956106f45672bcf93c624e653ee4bb",
+          "md5": "ca569e952992d40c298e109742a108fe"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "profiling-v160.9-sources.jar",
+          "url": "profiling-v160.9-sources.jar",
+          "size": 11196,
+          "sha512": "5c113bb80dfd1f097bcca5afd802be0e820ce0d18e92efda9f9dfa5b917da7520f30381d6469d2df391b3be7467e26ed214c596a3a7a1ecb84beb2b0a34ad940",
+          "sha256": "ada4346adde38d4093b759965f9d7202a240db24bc940798a631e7a3a848aa58",
+          "sha1": "736cc495c2868ca9ccc2cd51b18459ab5d082702",
+          "md5": "571e72c824e4bc01bc995af2631e9460"
+        }
+      ]
+    }
+  ]
+}

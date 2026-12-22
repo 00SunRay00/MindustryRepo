@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "backend-sdl",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "backend-sdl-v160.9.jar",
+          "url": "backend-sdl-v160.9.jar",
+          "size": 3020150,
+          "sha512": "e0dae8e7eac15cd79b10accb0bb56fa72c256b75948ff970ee73c93512d4284584016ba1cce28b4aff763c07318c445aa775a6f9ed70ff459a62a50e348dfc45",
+          "sha256": "e601330394c55b0cc3f3867a6bf152f32d988bb729b1b2ffb461d0cb4ed6cd84",
+          "sha1": "566fd2624c579d7c1c82e5b4ee0b4e86bf4c4805",
+          "md5": "29e3b0efe1b9cb1bad423f410e33efd3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-sdl-v160.9.jar",
+          "url": "backend-sdl-v160.9.jar",
+          "size": 3020150,
+          "sha512": "e0dae8e7eac15cd79b10accb0bb56fa72c256b75948ff970ee73c93512d4284584016ba1cce28b4aff763c07318c445aa775a6f9ed70ff459a62a50e348dfc45",
+          "sha256": "e601330394c55b0cc3f3867a6bf152f32d988bb729b1b2ffb461d0cb4ed6cd84",
+          "sha1": "566fd2624c579d7c1c82e5b4ee0b4e86bf4c4805",
+          "md5": "29e3b0efe1b9cb1bad423f410e33efd3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-sdl-v160.9-sources.jar",
+          "url": "backend-sdl-v160.9-sources.jar",
+          "size": 3001457,
+          "sha512": "3ed3c41b28237dc34ca17541e0c5642b60599a7fb89244883dda17e4caffba72b6e10f5fe0a2a77ebc9cb6b3391e1f6799481b4325da9568b03c8765d2e0741f",
+          "sha256": "8e10496ad92a5caceb0213db2bf47f75a69baedf9d63889a9099fcd1729da97e",
+          "sha1": "08241ec827b5a7bb8ded5883ece50c13592a5f0e",
+          "md5": "170e7612d8ec189c40309b27d32952ae"
+        }
+      ]
+    }
+  ]
+}

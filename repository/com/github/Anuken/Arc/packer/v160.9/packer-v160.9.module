@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "packer",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "packer-v160.9.jar",
+          "url": "packer-v160.9.jar",
+          "size": 52630,
+          "sha512": "5a508709f2179a715187ca54e99e55b72cf9278eb1367342007fab6b97f74ae413cc8d6899cfac93ce5430b68cbe27ae8315fa61f760998c778b7f3a0045cc82",
+          "sha256": "79fd95be9345044501ffe9d7414e06fb4d2519cb5c3446a10d06b3895859cc41",
+          "sha1": "7dee0e833eb3944cfdb47d3ce041bce4f72aecab",
+          "md5": "29c398e6ff75c72f743b8ae48e8a41bb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packer-v160.9.jar",
+          "url": "packer-v160.9.jar",
+          "size": 52630,
+          "sha512": "5a508709f2179a715187ca54e99e55b72cf9278eb1367342007fab6b97f74ae413cc8d6899cfac93ce5430b68cbe27ae8315fa61f760998c778b7f3a0045cc82",
+          "sha256": "79fd95be9345044501ffe9d7414e06fb4d2519cb5c3446a10d06b3895859cc41",
+          "sha1": "7dee0e833eb3944cfdb47d3ce041bce4f72aecab",
+          "md5": "29c398e6ff75c72f743b8ae48e8a41bb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "packer-v160.9-sources.jar",
+          "url": "packer-v160.9-sources.jar",
+          "size": 24170,
+          "sha512": "96f13f17fae124aa9fd9f38cd44b44ee9c637adde543b378206d0264993215bdcef7b9d4378efabfba7ec432c58904f86497fe031d79bd7de62f94311ff9e6e3",
+          "sha256": "ff73393cd58fb3e2aa55312ccc83e86af72df2eefed1ae9df687bfa799b98b18",
+          "sha1": "e57e391c550f6f44daa2d6d8cd819c5398e208bb",
+          "md5": "dc63bd16e9520a485659a12df8f28dc2"
+        }
+      ]
+    }
+  ]
+}

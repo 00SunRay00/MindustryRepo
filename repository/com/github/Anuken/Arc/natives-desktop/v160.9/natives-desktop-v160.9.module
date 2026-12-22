@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "natives-desktop",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "natives-desktop-v160.9.jar",
+          "url": "natives-desktop-v160.9.jar",
+          "size": 1628923,
+          "sha512": "7f64bd7107808bc71fddd532d67236e25f54955987374b47f84d5e78b804d8affbb313acabcd9fa06d71cc503887d688f55f6e94565cd13c715516b9f45884e4",
+          "sha256": "4d46f4d2d72cfe55dfab8c98c2fb33e0598206172993af763ce45456d63df6fd",
+          "sha1": "72f0c752c1454176caacbb0f87b20d2b2718cbaf",
+          "md5": "cdfbb8adcba9ff438c7c7fed20ba43b0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-desktop-v160.9.jar",
+          "url": "natives-desktop-v160.9.jar",
+          "size": 1628923,
+          "sha512": "7f64bd7107808bc71fddd532d67236e25f54955987374b47f84d5e78b804d8affbb313acabcd9fa06d71cc503887d688f55f6e94565cd13c715516b9f45884e4",
+          "sha256": "4d46f4d2d72cfe55dfab8c98c2fb33e0598206172993af763ce45456d63df6fd",
+          "sha1": "72f0c752c1454176caacbb0f87b20d2b2718cbaf",
+          "md5": "cdfbb8adcba9ff438c7c7fed20ba43b0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-desktop-v160.9-sources.jar",
+          "url": "natives-desktop-v160.9-sources.jar",
+          "size": 1628923,
+          "sha512": "e37e730ae901e08f6877877080a9078b44f2e6589ef70132f9abcf788b37e5ff4d794849abef932e42645427c20f662266bc5b6f0ad28007b981010a8118e229",
+          "sha256": "cef48a6681847b762fdf52e3949ad2ac3197371e9e759d79a8c8daa17733815d",
+          "sha1": "8ce2a7523410b659b7d1d568be1abaa93f2dfe4c",
+          "md5": "3b1c46a2d5f524a699a643c4740cf426"
+        }
+      ]
+    }
+  ]
+}

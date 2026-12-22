@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "natives",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "natives-v160.9.jar",
+          "url": "natives-v160.9.jar",
+          "size": 261,
+          "sha512": "fba053f90e448545e09f01c30fa8e583014acbf8925c32460dd6d21cc9eb1921c0f5b46b0794c1a49f0e896defa58809c1981830e532c647c537c5ca225e4265",
+          "sha256": "a75dc94c8a3809e1ff225b43fe7ecb7f2ac625c46420ba6c6b619abb5a86bdbd",
+          "sha1": "5274b0e4909c6b5bcf512319ae937decd50c045f",
+          "md5": "f30480066554cb09d27a5b7d9e29a96f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-v160.9.jar",
+          "url": "natives-v160.9.jar",
+          "size": 261,
+          "sha512": "fba053f90e448545e09f01c30fa8e583014acbf8925c32460dd6d21cc9eb1921c0f5b46b0794c1a49f0e896defa58809c1981830e532c647c537c5ca225e4265",
+          "sha256": "a75dc94c8a3809e1ff225b43fe7ecb7f2ac625c46420ba6c6b619abb5a86bdbd",
+          "sha1": "5274b0e4909c6b5bcf512319ae937decd50c045f",
+          "md5": "f30480066554cb09d27a5b7d9e29a96f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-v160.9-sources.jar",
+          "url": "natives-v160.9-sources.jar",
+          "size": 261,
+          "sha512": "fba053f90e448545e09f01c30fa8e583014acbf8925c32460dd6d21cc9eb1921c0f5b46b0794c1a49f0e896defa58809c1981830e532c647c537c5ca225e4265",
+          "sha256": "a75dc94c8a3809e1ff225b43fe7ecb7f2ac625c46420ba6c6b619abb5a86bdbd",
+          "sha1": "5274b0e4909c6b5bcf512319ae937decd50c045f",
+          "md5": "f30480066554cb09d27a5b7d9e29a96f"
+        }
+      ]
+    }
+  ]
+}

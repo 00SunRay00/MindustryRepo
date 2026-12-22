@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "extensions",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "extensions-v160.9.jar",
+          "url": "extensions-v160.9.jar",
+          "size": 261,
+          "sha512": "621faf2d5b5606dc7eb9dc42b38bbc0dc532991b1d9378c02b626a0cc8a169d9bfadbdfa3a6d7adeeffcf51949a765af824876433f744a1fa6bac7e75aa11763",
+          "sha256": "e8d5f14c0d83330aa8ae6490d237e42cb1175dbb5c50cc70a2e70c0fe897b141",
+          "sha1": "25dd832329fc70fa6023a0758617fbb65f0b5c51",
+          "md5": "bdbc278852fa8127fb188301d946cf2f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extensions-v160.9.jar",
+          "url": "extensions-v160.9.jar",
+          "size": 261,
+          "sha512": "621faf2d5b5606dc7eb9dc42b38bbc0dc532991b1d9378c02b626a0cc8a169d9bfadbdfa3a6d7adeeffcf51949a765af824876433f744a1fa6bac7e75aa11763",
+          "sha256": "e8d5f14c0d83330aa8ae6490d237e42cb1175dbb5c50cc70a2e70c0fe897b141",
+          "sha1": "25dd832329fc70fa6023a0758617fbb65f0b5c51",
+          "md5": "bdbc278852fa8127fb188301d946cf2f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "extensions-v160.9-sources.jar",
+          "url": "extensions-v160.9-sources.jar",
+          "size": 261,
+          "sha512": "621faf2d5b5606dc7eb9dc42b38bbc0dc532991b1d9378c02b626a0cc8a169d9bfadbdfa3a6d7adeeffcf51949a765af824876433f744a1fa6bac7e75aa11763",
+          "sha256": "e8d5f14c0d83330aa8ae6490d237e42cb1175dbb5c50cc70a2e70c0fe897b141",
+          "sha1": "25dd832329fc70fa6023a0758617fbb65f0b5c51",
+          "md5": "bdbc278852fa8127fb188301d946cf2f"
+        }
+      ]
+    }
+  ]
+}

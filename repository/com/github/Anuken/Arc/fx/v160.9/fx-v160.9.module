@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "fx",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fx-v160.9.jar",
+          "url": "fx-v160.9.jar",
+          "size": 62584,
+          "sha512": "40d5931f7eff8b489e76dc12a795060dd80b0aa8cde64c8db9d109b75fb05bcb890cbd675ea02eac9a3905c1c57418216405f6ff9eac2a2a42f5b571fe8f6653",
+          "sha256": "8d62bcee3e22e7ee94a745fd47d1bf258e71abbb8c95713d576f69d7ea25382d",
+          "sha1": "abea4e06182b1eff139eac79421793d0a6c98d6c",
+          "md5": "33437b11953e1fac823a0b47bc2767b3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fx-v160.9.jar",
+          "url": "fx-v160.9.jar",
+          "size": 62584,
+          "sha512": "40d5931f7eff8b489e76dc12a795060dd80b0aa8cde64c8db9d109b75fb05bcb890cbd675ea02eac9a3905c1c57418216405f6ff9eac2a2a42f5b571fe8f6653",
+          "sha256": "8d62bcee3e22e7ee94a745fd47d1bf258e71abbb8c95713d576f69d7ea25382d",
+          "sha1": "abea4e06182b1eff139eac79421793d0a6c98d6c",
+          "md5": "33437b11953e1fac823a0b47bc2767b3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fx-v160.9-sources.jar",
+          "url": "fx-v160.9-sources.jar",
+          "size": 40348,
+          "sha512": "4e95dcdc74447290b36f67f0dfc39fd8449a6cdee2f018a76f69100c6a3c23575cff1d2bab4700066e2446ed0edf0d5e1c0e2dc82196ff586efb7bf908b261cf",
+          "sha256": "720c295753803b833f80af9f68dcb3343a45ccf3ff15e44cd12eb0b95501250e",
+          "sha1": "ccb125b6b0d0de14bea7587f282c798f4d4b94e6",
+          "md5": "509628d51f5fcd5275b1a66aeaddcad5"
+        }
+      ]
+    }
+  ]
+}

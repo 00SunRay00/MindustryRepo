@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "filedialogs",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "filedialogs-v160.9.jar",
+          "url": "filedialogs-v160.9.jar",
+          "size": 1039,
+          "sha512": "066307e477d398486f06864089c711708aa0a12c682825732d475f1f69ac96a4035f29955d7a9d1835053af234519a67c03322aa5068501decd8ca84546d17cf",
+          "sha256": "ca6d893da61d49c54e7299a55e8764772b33577b1203dcc111dc51d9c269b2c7",
+          "sha1": "d150c020c1558d5550533eed5aadff78b7ac09fa",
+          "md5": "3b69f5c227ff02e8d25f9b25ea4b327b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "filedialogs-v160.9.jar",
+          "url": "filedialogs-v160.9.jar",
+          "size": 1039,
+          "sha512": "066307e477d398486f06864089c711708aa0a12c682825732d475f1f69ac96a4035f29955d7a9d1835053af234519a67c03322aa5068501decd8ca84546d17cf",
+          "sha256": "ca6d893da61d49c54e7299a55e8764772b33577b1203dcc111dc51d9c269b2c7",
+          "sha1": "d150c020c1558d5550533eed5aadff78b7ac09fa",
+          "md5": "3b69f5c227ff02e8d25f9b25ea4b327b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "filedialogs-v160.9-sources.jar",
+          "url": "filedialogs-v160.9-sources.jar",
+          "size": 1476,
+          "sha512": "3cd94bdc7bd666aadae61a14dcb261eacef5ea2ceea88983c00c4b2e5d052cfa8edd7877e8e0e9264e92f981858cee99af452b31c507662a9cc1ec1691ac4c76",
+          "sha256": "3388fc3f97b792ea1dbbb7d7917f74bfa3bda5f6acc78e22964de144dcd21a69",
+          "sha1": "ce221e954a7adc333485e2fd5de3fb1ce7fdf25c",
+          "md5": "b622d1f4b5aec8f2c289738388e7d748"
+        }
+      ]
+    }
+  ]
+}

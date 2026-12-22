@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "natives-filedialogs",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "natives-filedialogs-v160.9.jar",
+          "url": "natives-filedialogs-v160.9.jar",
+          "size": 151097,
+          "sha512": "f449c419404da7a6a8a282bf1e6054c3935651fa1715c45450c906e7255dc1b86ffe5aa5cf6e51a0f19e85e3e04501e1904c155fc069e6d16cea52b1ad433e13",
+          "sha256": "b4e6c3ac21ebf819d6a0e0f1d3cd516ca6301e432167c61ceace2113685b2f62",
+          "sha1": "c633bdcaa8b75ed72b14ba446ffcb2ab8d1160a1",
+          "md5": "22c734a9f82b931233384435a98d3219"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-filedialogs-v160.9.jar",
+          "url": "natives-filedialogs-v160.9.jar",
+          "size": 151097,
+          "sha512": "f449c419404da7a6a8a282bf1e6054c3935651fa1715c45450c906e7255dc1b86ffe5aa5cf6e51a0f19e85e3e04501e1904c155fc069e6d16cea52b1ad433e13",
+          "sha256": "b4e6c3ac21ebf819d6a0e0f1d3cd516ca6301e432167c61ceace2113685b2f62",
+          "sha1": "c633bdcaa8b75ed72b14ba446ffcb2ab8d1160a1",
+          "md5": "22c734a9f82b931233384435a98d3219"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-filedialogs-v160.9-sources.jar",
+          "url": "natives-filedialogs-v160.9-sources.jar",
+          "size": 151097,
+          "sha512": "0e3c6bb5ebd8f3fb862ec0055cf25478eac763718507e9b341112a00d4d457ae5cad3846f8c311499a1754c77f662a28f751201f27b11b2be2b7223428a967bf",
+          "sha256": "13b26d518fbc514d01147a8842cc79adce85bdef816f584a924a2937eaa666eb",
+          "sha1": "5fd4c52c1f66657182fc3f53b4c3fcdee72d2542",
+          "md5": "dd4fcf22f086ae8d9530fcb341e06a29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "recorder",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "recorder-v160.9.jar",
+          "url": "recorder-v160.9.jar",
+          "size": 5720,
+          "sha512": "7d4f62c490c23932891baa6fc0ee5add2709816454b5e6968d602485f733febf95f945c695ee1d27e6b8f2b201e036cc4fc60aa4e1c6fb18bd5e054a9fa355f9",
+          "sha256": "1c6c7ba5343d5ccd5170bef984ee76e146c7942bdba894bbefa019753451a8da",
+          "sha1": "6e20c2b60e3557be8ab9541728138a5a25becdf0",
+          "md5": "9faa39ac13533f4b9a04275bb8c36b92"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "recorder-v160.9.jar",
+          "url": "recorder-v160.9.jar",
+          "size": 5720,
+          "sha512": "7d4f62c490c23932891baa6fc0ee5add2709816454b5e6968d602485f733febf95f945c695ee1d27e6b8f2b201e036cc4fc60aa4e1c6fb18bd5e054a9fa355f9",
+          "sha256": "1c6c7ba5343d5ccd5170bef984ee76e146c7942bdba894bbefa019753451a8da",
+          "sha1": "6e20c2b60e3557be8ab9541728138a5a25becdf0",
+          "md5": "9faa39ac13533f4b9a04275bb8c36b92"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "recorder-v160.9-sources.jar",
+          "url": "recorder-v160.9-sources.jar",
+          "size": 2907,
+          "sha512": "1742f6aa3d443df11193297648d3fbdc5325d4b339bb87ae612f1a6ec524915d585790b89e4e16f0c21b2f6ce13897a69044ec8d65619bc67cbef55b4a9ffb19",
+          "sha256": "90eec666dcb357efd8f943a3eb7796d72459ad061c6d7aab216305c01a54d9e4",
+          "sha1": "ffaa90eda62a49e1122f346879a0e95fb4d95959",
+          "md5": "1947143ed17416afe892b19e68316974"
+        }
+      ]
+    }
+  ]
+}

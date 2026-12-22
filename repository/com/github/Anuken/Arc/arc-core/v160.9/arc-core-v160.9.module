@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "arc-core",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "arc-core-v160.9.jar",
+          "url": "arc-core-v160.9.jar",
+          "size": 1250123,
+          "sha512": "ccb24782db1c8c20c8a5107f692f66ac2517f3c83205353584d11669dff5ed95b91707e06d6c15b69a94da8f496fc43faddc8e2068c262c8c9079552e9c9c182",
+          "sha256": "d8f1c5744897f3845851c4da4f374b39e701bed03a999542c0ba171d133eba05",
+          "sha1": "c51b8cb126b051f6c03b9b35661eb5bbadd49368",
+          "md5": "6ed02b70a73d5eda2dff2c2e2def56c3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "arc-core-v160.9.jar",
+          "url": "arc-core-v160.9.jar",
+          "size": 1250123,
+          "sha512": "ccb24782db1c8c20c8a5107f692f66ac2517f3c83205353584d11669dff5ed95b91707e06d6c15b69a94da8f496fc43faddc8e2068c262c8c9079552e9c9c182",
+          "sha256": "d8f1c5744897f3845851c4da4f374b39e701bed03a999542c0ba171d133eba05",
+          "sha1": "c51b8cb126b051f6c03b9b35661eb5bbadd49368",
+          "md5": "6ed02b70a73d5eda2dff2c2e2def56c3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "arc-core-v160.9-sources.jar",
+          "url": "arc-core-v160.9-sources.jar",
+          "size": 710669,
+          "sha512": "447624128190570a1bbb5971e65869bc8ca36979323fbe34e7b9940844f54eeeeb3703f6e177b7647f798d01f2f1ff8a431caae500c942267bd07ac3d2ebc6da",
+          "sha256": "6e75339f3ad5d813da38257eca19441ded4288fcb98a338230a412bb6fff00d5",
+          "sha1": "5ce4113d320e5307f08aa2af96f6ccb4144fd11d",
+          "md5": "58b0eea0a059bba6800e79761fb2fdb2"
+        }
+      ]
+    }
+  ]
+}

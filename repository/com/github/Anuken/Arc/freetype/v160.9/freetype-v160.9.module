@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "freetype",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "freetype-v160.9.jar",
+          "url": "freetype-v160.9.jar",
+          "size": 35563,
+          "sha512": "1edce3c8e751e8419f404e78005cb7d024e0c33b53007423aa7f9b6e41903f6637a4b5be076b211f23e548ce27f9edf88c58da1db60d0909a5d51998f138921a",
+          "sha256": "18e28311c68cd231e39328eb3fa660ca88eab72235d7cbc1cdd10d51dc57b710",
+          "sha1": "fe05102394939d31f2111290881dfc245d41ab30",
+          "md5": "e3d54acac93883f70d80dccd8bd69a2c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "freetype-v160.9.jar",
+          "url": "freetype-v160.9.jar",
+          "size": 35563,
+          "sha512": "1edce3c8e751e8419f404e78005cb7d024e0c33b53007423aa7f9b6e41903f6637a4b5be076b211f23e548ce27f9edf88c58da1db60d0909a5d51998f138921a",
+          "sha256": "18e28311c68cd231e39328eb3fa660ca88eab72235d7cbc1cdd10d51dc57b710",
+          "sha1": "fe05102394939d31f2111290881dfc245d41ab30",
+          "md5": "e3d54acac93883f70d80dccd8bd69a2c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "freetype-v160.9-sources.jar",
+          "url": "freetype-v160.9-sources.jar",
+          "size": 16761,
+          "sha512": "3de37ae479a40afed8731ac8f0840c1be0e2eb090dbf4f9a1502d766671bde8ef6571a8092079cab541a1644bddec69430c9078eea6c91b71f00cf040651d2e8",
+          "sha256": "addc3ff328c706c62c81f52360f499f865d36ed0afc6a6b03265db6ba2923ae4",
+          "sha1": "4f15b9073c71890fde671e26fdcd0f00010ea68c",
+          "md5": "3a211f914ac7d775dadcfcc6c6717d40"
+        }
+      ]
+    }
+  ]
+}

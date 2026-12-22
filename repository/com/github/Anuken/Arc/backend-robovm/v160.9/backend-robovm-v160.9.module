@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "backend-robovm",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-rt",
+          "version": {
+            "requires": "2.3.26"
+          }
+        },
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-objc",
+          "version": {
+            "requires": "2.3.26"
+          }
+        },
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-cocoatouch",
+          "version": {
+            "requires": "2.3.26"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "backend-robovm-v160.9.jar",
+          "url": "backend-robovm-v160.9.jar",
+          "size": 87108,
+          "sha512": "526f746ea4f61120f607bfecf0b6031a7534f4badf2977fcbf8ec7b52220fbe181e60bb00ad5ca596ed5e8cb78eaadfa8de00500a946ddcbc9161ba4c5808c44",
+          "sha256": "2ef4ed1476dfe826db9d606f1d8cac2b076d4b8469b46f3bd6ba97e11b880221",
+          "sha1": "d2b2743a25e8a90cb11a22a3960a53da37fdedea",
+          "md5": "2c6a53133578e406f7747af9524ac8e7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-rt",
+          "version": {
+            "requires": "2.3.26"
+          }
+        },
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-objc",
+          "version": {
+            "requires": "2.3.26"
+          }
+        },
+        {
+          "group": "com.mobidevelop.robovm",
+          "module": "robovm-cocoatouch",
+          "version": {
+            "requires": "2.3.26"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "backend-robovm-v160.9.jar",
+          "url": "backend-robovm-v160.9.jar",
+          "size": 87108,
+          "sha512": "526f746ea4f61120f607bfecf0b6031a7534f4badf2977fcbf8ec7b52220fbe181e60bb00ad5ca596ed5e8cb78eaadfa8de00500a946ddcbc9161ba4c5808c44",
+          "sha256": "2ef4ed1476dfe826db9d606f1d8cac2b076d4b8469b46f3bd6ba97e11b880221",
+          "sha1": "d2b2743a25e8a90cb11a22a3960a53da37fdedea",
+          "md5": "2c6a53133578e406f7747af9524ac8e7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-robovm-v160.9-sources.jar",
+          "url": "backend-robovm-v160.9-sources.jar",
+          "size": 47881,
+          "sha512": "ed8cffc074ea0eab14ca3cd5640f3ba23d8e9e3978322253ae1866da7a78d7e9c706ebeb5fe09c4435f0e0f51e3343b4eab80268a08630e76666069ca6040d86",
+          "sha256": "0c02d8e095eacec22b926a3fd54381ef5ad0d86ea886baef466ce5d28d0d1f62",
+          "sha1": "067587042ccf76168551819f70c4105acdfd08a3",
+          "md5": "37a3dc94fcdfd7499f9c24bea8ec3382"
+        }
+      ]
+    }
+  ]
+}

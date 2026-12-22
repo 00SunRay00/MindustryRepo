@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "natives-freetype-desktop",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-desktop-v160.9.jar",
+          "url": "natives-freetype-desktop-v160.9.jar",
+          "size": 1122534,
+          "sha512": "b862df5128ebd57f701bd52ce4e11fa85e9d4e53d6802ff9a016020dbfaaad7ab03c5c1f1e9aa38b59fdb43403598df94d475758f7b8abe427062dafa632b7b6",
+          "sha256": "510590b34b6736851b374091f9b11d1a35230554308e58adbfc8e3bd6215ca59",
+          "sha1": "1f0f28e1367ba49d8b8d4d170540078c21e119f2",
+          "md5": "b02d12ce716b95f672d7f613567988f9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-desktop-v160.9.jar",
+          "url": "natives-freetype-desktop-v160.9.jar",
+          "size": 1122534,
+          "sha512": "b862df5128ebd57f701bd52ce4e11fa85e9d4e53d6802ff9a016020dbfaaad7ab03c5c1f1e9aa38b59fdb43403598df94d475758f7b8abe427062dafa632b7b6",
+          "sha256": "510590b34b6736851b374091f9b11d1a35230554308e58adbfc8e3bd6215ca59",
+          "sha1": "1f0f28e1367ba49d8b8d4d170540078c21e119f2",
+          "md5": "b02d12ce716b95f672d7f613567988f9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-desktop-v160.9-sources.jar",
+          "url": "natives-freetype-desktop-v160.9-sources.jar",
+          "size": 1122534,
+          "sha512": "669f1d1db075aae8f60bccdbe3c9a3954dd6d698fea2b580aaf12d577c17758c7014a3ac4584a1fa470cc099ba5932c03a5d142dbaade569b022b436f8816057",
+          "sha256": "2cb26acf458e553d7c3a3d6e20a64c7622d2b3a8b2ed941bc3b9edc8411cda55",
+          "sha1": "1b90a6dc51bf0e05290d1587125407f95a1de6e8",
+          "md5": "596663676c23ddc24a3d80e72f0895e2"
+        }
+      ]
+    }
+  ]
+}

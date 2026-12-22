@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "g3d",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "g3d-v160.9.jar",
+          "url": "g3d-v160.9.jar",
+          "size": 45674,
+          "sha512": "179aaa6679a5eceb0066fc723fd8db2b0ae52779d470e2df6c3470d1548aa8cff3c5903093a76741d2b389fa5cf96474fab55e5102c04c0b8f593b5b8c5cee78",
+          "sha256": "a4729a141bd8c7957e4107611d75b83c8dba476d00eaf16332f2639920abae60",
+          "sha1": "9013e53bcaf4d04e248bd3942974f5bc9da21151",
+          "md5": "8155e384832a841c2cd4afb498067e65"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "g3d-v160.9.jar",
+          "url": "g3d-v160.9.jar",
+          "size": 45674,
+          "sha512": "179aaa6679a5eceb0066fc723fd8db2b0ae52779d470e2df6c3470d1548aa8cff3c5903093a76741d2b389fa5cf96474fab55e5102c04c0b8f593b5b8c5cee78",
+          "sha256": "a4729a141bd8c7957e4107611d75b83c8dba476d00eaf16332f2639920abae60",
+          "sha1": "9013e53bcaf4d04e248bd3942974f5bc9da21151",
+          "md5": "8155e384832a841c2cd4afb498067e65"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "g3d-v160.9-sources.jar",
+          "url": "g3d-v160.9-sources.jar",
+          "size": 35333,
+          "sha512": "295f303f26d9a8f30c8f58a6a4832e375b0bedca8138b1d76e2d50a780c3f51380e37e5b13e5304681b5ca83f10898b34e5e32e66170c3da97fa29af8aa2b10b",
+          "sha256": "814ebb96918906932790048cc488132a81e6cb860bcdd1102cc0d127bf97b910",
+          "sha1": "a07c5c39803dfa6f4e06d6032c1098859d9744be",
+          "md5": "4594e635e944bd7e951876ad9bb0823a"
+        }
+      ]
+    }
+  ]
+}

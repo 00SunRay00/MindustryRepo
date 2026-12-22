@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "backend-headless",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "backend-headless-v160.9.jar",
+          "url": "backend-headless-v160.9.jar",
+          "size": 4079,
+          "sha512": "e6c422570514b3fa9007f0ad0a7317ba19523c3aac3a5355cf476bb56356b7d486495f9f2c860a581154cb2b42f36698f41720212a8bbb5b9fe544ed0203eeea",
+          "sha256": "4f632b0514c24c5db0deb6e3ca6270d225fdd7581c910e147df4f7b6b97a4c23",
+          "sha1": "ebbdd42b36c0cb4e50b58704026362314e495e0d",
+          "md5": "6e0cb17c9100a6652c4112320a1a6ddf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-headless-v160.9.jar",
+          "url": "backend-headless-v160.9.jar",
+          "size": 4079,
+          "sha512": "e6c422570514b3fa9007f0ad0a7317ba19523c3aac3a5355cf476bb56356b7d486495f9f2c860a581154cb2b42f36698f41720212a8bbb5b9fe544ed0203eeea",
+          "sha256": "4f632b0514c24c5db0deb6e3ca6270d225fdd7581c910e147df4f7b6b97a4c23",
+          "sha1": "ebbdd42b36c0cb4e50b58704026362314e495e0d",
+          "md5": "6e0cb17c9100a6652c4112320a1a6ddf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-headless-v160.9-sources.jar",
+          "url": "backend-headless-v160.9-sources.jar",
+          "size": 1807,
+          "sha512": "9ed4e364cf3a9798b35876348365fa6feea5e5025552e8dab69bf7513d1e5ec6828bd4e19aa7450b36aa7a34e7e76613291f9f5ea55480178e27efeae807a597",
+          "sha256": "78af550cd5426d940af007066a7660f1d7a982048a2f567192fffb4b1f572331",
+          "sha1": "e13867190f2a606d69f34ca783c295c33d3e937f",
+          "md5": "d2d828e17c655bed4b45bdcd62a27d40"
+        }
+      ]
+    }
+  ]
+}

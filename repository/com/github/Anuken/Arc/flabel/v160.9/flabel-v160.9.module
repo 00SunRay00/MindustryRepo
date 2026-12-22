@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "flabel",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "flabel-v160.9.jar",
+          "url": "flabel-v160.9.jar",
+          "size": 36069,
+          "sha512": "f5ffa5bbc0bcad4a8d2c95aec35d243eb24273e2f88f256c11d7d06c61e5011c4b792f11e4259e8443c3c75df899226f389f97aeb75d81fb41981249c42d04ab",
+          "sha256": "e2a9a0fe945e2f71404e8640efe4bedca261c05803d4bd58a7ecf529589d4490",
+          "sha1": "6c5f86937f7bedf1477ccba826f31bc5ba634588",
+          "md5": "11e3368eed508ee5a83808ddb609373c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flabel-v160.9.jar",
+          "url": "flabel-v160.9.jar",
+          "size": 36069,
+          "sha512": "f5ffa5bbc0bcad4a8d2c95aec35d243eb24273e2f88f256c11d7d06c61e5011c4b792f11e4259e8443c3c75df899226f389f97aeb75d81fb41981249c42d04ab",
+          "sha256": "e2a9a0fe945e2f71404e8640efe4bedca261c05803d4bd58a7ecf529589d4490",
+          "sha1": "6c5f86937f7bedf1477ccba826f31bc5ba634588",
+          "md5": "11e3368eed508ee5a83808ddb609373c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flabel-v160.9-sources.jar",
+          "url": "flabel-v160.9-sources.jar",
+          "size": 22045,
+          "sha512": "c77b8a18c788a481db35480ffab0314609284d2deabf97683ee8b2ab2b306bd80272868d3ffc525f1951a51b02b2d092bd83c9c7d5aedbe70dcc938b7e2ad0ad",
+          "sha256": "395f32917ec25496039d8e306be4bb8abdf5c34594c30811bdf459a01f0d4b26",
+          "sha1": "a98e0fc77f6c6478c8bc71ffb106ccac3543b983",
+          "md5": "2abbe1f838f94c856d181102c29dcdbc"
+        }
+      ]
+    }
+  ]
+}

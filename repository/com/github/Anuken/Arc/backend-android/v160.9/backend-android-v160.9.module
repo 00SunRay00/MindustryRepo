@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "backend-android",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "backend-android-v160.9.jar",
+          "url": "backend-android-v160.9.jar",
+          "size": 69343,
+          "sha512": "bb8461b93b7cbc40acefeb58fb4035c52e823c272044ce7f14d0fc5e5b0835b9b46dbf015a453372e957b7cf34842ea4c295a8758b512f3bdcd617cdf503bfc1",
+          "sha256": "ab912769e688c67b5a6cc849e3b1d2a966687cf75500621cf2e5ded23101284d",
+          "sha1": "59671107ad5d3da83480e91866ea3e00862c8dca",
+          "md5": "b5864464af5717a24da8661cd656c948"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-android-v160.9.jar",
+          "url": "backend-android-v160.9.jar",
+          "size": 69343,
+          "sha512": "bb8461b93b7cbc40acefeb58fb4035c52e823c272044ce7f14d0fc5e5b0835b9b46dbf015a453372e957b7cf34842ea4c295a8758b512f3bdcd617cdf503bfc1",
+          "sha256": "ab912769e688c67b5a6cc849e3b1d2a966687cf75500621cf2e5ded23101284d",
+          "sha1": "59671107ad5d3da83480e91866ea3e00862c8dca",
+          "md5": "b5864464af5717a24da8661cd656c948"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "backend-android-v160.9-sources.jar",
+          "url": "backend-android-v160.9-sources.jar",
+          "size": 36439,
+          "sha512": "76d4ebf3145a0ed0f678d37003dd984ca9ab25c8a1c2afee470b8616e84dfb47a4c1c3492bbafd9c3fd759ffe89a61e0933c84744d8f910d9f3aac823aa5a71b",
+          "sha256": "462437a95ec07ac9a3832139270849a39b0246686e187ec0e88954d7e5a17df6",
+          "sha1": "4915b8df457ab914b7a66c4ba3f593d17173f877",
+          "md5": "ee16a0b9a0159aa1d15bc8120be7bdf9"
+        }
+      ]
+    }
+  ]
+}

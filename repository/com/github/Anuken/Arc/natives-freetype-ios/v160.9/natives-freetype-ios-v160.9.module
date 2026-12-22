@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken.Arc",
+    "module": "natives-freetype-ios",
+    "version": "v160.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-ios-v160.9.jar",
+          "url": "natives-freetype-ios-v160.9.jar",
+          "size": 2072833,
+          "sha512": "99714abf04727800409378fa7606b2ff5bf786db010417a6186a0abea0f59261366cce8328c8c134573820e82092e149ad1b7bb0cf80fdae2b853f8f1d27f4f7",
+          "sha256": "35db9409e0d0060c4d36052ac57ad145009145ef18ba4f608356651da85a7c42",
+          "sha1": "8eb85888b2023ee63e34200683a9074fe31a8db4",
+          "md5": "638c7a0a8a0ad609a21d81a309f1d622"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-ios-v160.9.jar",
+          "url": "natives-freetype-ios-v160.9.jar",
+          "size": 2072833,
+          "sha512": "99714abf04727800409378fa7606b2ff5bf786db010417a6186a0abea0f59261366cce8328c8c134573820e82092e149ad1b7bb0cf80fdae2b853f8f1d27f4f7",
+          "sha256": "35db9409e0d0060c4d36052ac57ad145009145ef18ba4f608356651da85a7c42",
+          "sha1": "8eb85888b2023ee63e34200683a9074fe31a8db4",
+          "md5": "638c7a0a8a0ad609a21d81a309f1d622"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "natives-freetype-ios-v160.9-sources.jar",
+          "url": "natives-freetype-ios-v160.9-sources.jar",
+          "size": 2072833,
+          "sha512": "71e7a825aea2520effda40e0eb6eb9544eb758a79999d4819aefa3322645adf952d524444166ffb9d110b44b5595a8100feddb2d6823d32e0200b276704b4303",
+          "sha256": "ea8c50732e71ea84723a0934ffe4a85fb1d432685b919a0edc31ef432b2b6f15",
+          "sha1": "703ad6d19e19af49f3768b9466e75842a38551cc",
+          "md5": "e249d3c7a88011e6f0507bd9f864c2e6"
+        }
+      ]
+    }
+  ]
+}
