@@ -3,8 +3,8 @@
     <groupId>com.github.Anuken</groupId>
     <artifactId>rhino</artifactId>
     <versioning>
-        <latest>8bfa7a1d5e06f76eb256c82ce2e055272447db15</latest>
-        <release>8bfa7a1d5e06f76eb256c82ce2e055272447db15</release>
+        <latest>62b83c179a68c4923170b48157e252120d84c81c</latest>
+        <release>62b83c179a68c4923170b48157e252120d84c81c</release>
         <versions>
             <version>73a812444ac388ac2d94013b5cadc8f70b7ea027</version>
             <version>54b75cbd1207ef1fd5cff517cbd188e763c85baa</version>
@@ -14,6 +14,7 @@
             <version>57b17624320ca2d90455928cef013f36ceb0504f</version>
             <version>140906ff90c7066d439660a26258b34d1258adb8</version>
             <version>8bfa7a1d5e06f76eb256c82ce2e055272447db15</version>
+            <version>62b83c179a68c4923170b48157e252120d84c81c</version>
         </versions>
         <lastUpdated>20240616154421</lastUpdated>
     </versioning>

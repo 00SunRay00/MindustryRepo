@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.Anuken",
+    "module": "rhino",
+    "version": "62b83c179a68c4923170b48157e252120d84c81c",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "rhino-62b83c179a68c4923170b48157e252120d84c81c.jar",
+          "url": "rhino-62b83c179a68c4923170b48157e252120d84c81c.jar",
+          "size": 2057642,
+          "sha512": "c193b8ee4df12c5090b55235a6d45bc75b4b7eb8dfe076306256d05c2279cca4e21ab4b9cdac26100b4133086bf45fe4f6cef0ea76e09b4f9aeb9e855955cea5",
+          "sha256": "b933569f87b271efe2679cdadecb3a5461004a1c8b8b498c494c9b5df50d97f7",
+          "sha1": "ea49dfbeab413b8071ac6a0b7dad66bb8201a3f4",
+          "md5": "a908dd97698c781f28033010092372ec"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rhino-62b83c179a68c4923170b48157e252120d84c81c.jar",
+          "url": "rhino-62b83c179a68c4923170b48157e252120d84c81c.jar",
+          "size": 2057642,
+          "sha512": "c193b8ee4df12c5090b55235a6d45bc75b4b7eb8dfe076306256d05c2279cca4e21ab4b9cdac26100b4133086bf45fe4f6cef0ea76e09b4f9aeb9e855955cea5",
+          "sha256": "b933569f87b271efe2679cdadecb3a5461004a1c8b8b498c494c9b5df50d97f7",
+          "sha1": "ea49dfbeab413b8071ac6a0b7dad66bb8201a3f4",
+          "md5": "a908dd97698c781f28033010092372ec"
+        }
+      ]
+    }
+  ]
+}
